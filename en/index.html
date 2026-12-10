@@ -4,126 +4,131 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>StarTune - One-Click Apple Music Favorites</title>
-    <meta name="description" content="StarTune - macOS Menu Bar App to favorite Apple Music songs with one click.">
-    <meta name="theme-color" content="#000000">
-    <meta name="color-scheme" content="light">
+    <title>StarTune – favorite the song that’s playing with one click</title>
+    <meta name="description" content="StarTune is a menu bar app for the Mac. It detects which song is playing in Apple Music, and you favorite it with one click.">
+    <meta name="theme-color" content="#fbfbfd" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
 
-    <meta property="og:title" content="StarTune - One-Click Apple Music Favorites">
-    <meta property="og:description" content="macOS Menu Bar App to favorite Apple Music songs with one click.">
+    <meta property="og:title" content="StarTune – favorite the song that’s playing with one click">
+    <meta property="og:description" content="Menu bar app for the Mac: detects which song is playing in Apple Music, and you favorite it with one click.">
 
+    <link rel="alternate" hreflang="de" href="../index.html">
     <link rel="icon" type="image/svg+xml" href="../images/favicon.svg">
     <link rel="stylesheet" href="../css/styles.css">
 </head>
 <body>
     <header class="header">
-        <nav class="nav">
-            <a href="index.html" class="logo">StarTune</a>
-            <div class="nav-links">
-                <a href="#features">Features</a>
-                <a href="#download" class="nav-cta">Download</a>
-                <div class="lang-switcher">
-                    <a href="../index.html">DE</a>
-                    <span>/</span>
-                    <a href="index.html" class="active">EN</a>
-                </div>
-            </div>
-        </nav>
+        <div class="wrap">
+            <a href="index.html" class="brand"><span class="app-icon" aria-hidden="true"></span>StarTune</a>
+            <nav class="lang" aria-label="Language">
+                <a href="../index.html" lang="de">DE</a>
+                <a href="index.html" aria-current="page" lang="en">EN</a>
+            </nav>
+        </div>
     </header>
 
     <main>
-        <!-- Hero -->
         <section class="hero">
-            <div class="hero-content">
-                <p class="hero-label">macOS Menu Bar App</p>
-                <h1 class="hero-title">
-                    Favorite Songs<br>
-                    <span class="hero-highlight">with One Click</span>
-                </h1>
-                <p class="hero-desc">
-                    StarTune automatically detects what's playing in Apple Music
-                    and adds it to your favorites. No detours.
-                </p>
-                <a href="https://apps.apple.com/app/startune-menubar/id6754570255?mt=12" class="btn-primary" rel="noopener">
-                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
-                    Mac App Store
-                </a>
-                <span class="hero-price">$0.99</span>
-            </div>
-        </section>
+            <div class="wrap">
+                <span class="app-icon large" aria-hidden="true"></span>
+                <h1>Favorite the song that’s playing with one click.</h1>
+                <p class="lead">StarTune lives in your Mac’s menu bar and detects which song is playing in Apple Music. One click on “Add to Favorites”, and it’s in your favorites.</p>
+                <div class="cta">
+                    <a href="https://apps.apple.com/app/startune-menubar/id6754570255?mt=12" class="btn" rel="noopener">
+                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+                        Get it on the Mac App Store
+                    </a>
+                </div>
 
-        <!-- Features Bento -->
-        <section id="features" class="features">
-            <div class="bento">
-                <div class="bento-item bento-large">
-                    <span class="bento-label">Live Detection</span>
-                    <p class="bento-text">Automatically detects which song is currently playing. No more manual searching.</p>
-                    <div class="bento-visual">
-                        <div class="mock-player">
-                            <div class="mock-art"></div>
-                            <div class="mock-info">
-                                <div class="mock-title"></div>
-                                <div class="mock-artist"></div>
-                            </div>
-                            <div class="mock-star">★</div>
-                        </div>
+                <div class="desk" role="img" aria-label="StarTune window in the menu bar with cover, song title and the “Add to Favorites” button">
+                    <div class="menubar" aria-hidden="true">
+                        <span class="mb-star"><svg viewBox="0 0 24 24"><path d="M12 2l3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z"/></svg></span>
+                        <span>Thu Dec 10 3:42 PM</span>
                     </div>
-                </div>
-
-                <div class="bento-item">
-                    <span class="bento-label">Privacy First</span>
-                    <p class="bento-text">All data stays on your Mac. No cloud. No trackers.</p>
-                </div>
-
-                <div class="bento-item">
-                    <span class="bento-label">Native App</span>
-                    <p class="bento-text">SwiftUI & MusicKit. Feels like a part of macOS.</p>
-                </div>
-
-                <div class="bento-item bento-wide">
-                    <div class="bento-steps">
-                        <div class="step">
-                            <span class="step-num">01</span>
-                            <span class="step-text">Install</span>
+                    <div class="panel" aria-hidden="true">
+                        <div class="now">
+                            <div class="cover"></div>
+                            <div><div class="t">Lichter der Stadt</div><div class="m">Nordwärts · Nachtfahrt</div></div>
                         </div>
-                        <div class="step-arrow">→</div>
-                        <div class="step">
-                            <span class="step-num">02</span>
-                            <span class="step-text">Listen to Music</span>
-                        </div>
-                        <div class="step-arrow">→</div>
-                        <div class="step">
-                            <span class="step-num">03</span>
-                            <span class="step-text">Click the Star</span>
-                        </div>
+                        <div class="p-primary"><svg viewBox="0 0 24 24"><path d="M12 2l3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z"/></svg>Add to Favorites</div>
+                        <div class="p-sep"></div>
+                        <div class="p-foot"><span class="p-link">Settings…</span><span>Quit<kbd>⌘Q</kbd></span></div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Download -->
-        <section id="download" class="download">
-            <div class="download-content">
-                <h2 class="download-title">Ready?</h2>
-                <a href="https://apps.apple.com/app/startune-menubar/id6754570255?mt=12" class="btn-download" rel="noopener">
-                    Download Now
-                </a>
-                <p class="download-req">Requires macOS 14+ and Apple Music</p>
+        <section class="section">
+            <div class="wrap split">
+                <div>
+                    <h2>You see right away what’s already a favorite.</h2>
+                    <ul class="facts">
+                        <li>
+                            <h3>Cover, title, artist</h3>
+                            <p>One click on the icon in the menu bar shows you the song that’s playing, with cover, artist and album.</p>
+                        </li>
+                        <li>
+                            <h3>Already in? Then it says so.</h3>
+                            <p>If the song is already a favorite, StarTune shows “In Your Favorites”. With “Remove” you take it out again.</p>
+                        </li>
+                    </ul>
+                </div>
+                <div class="desk" role="img" aria-label="StarTune window: the song is in your favorites, next to it the “Remove” link">
+                    <div class="menubar" aria-hidden="true">
+                        <span class="mb-star"><svg viewBox="0 0 24 24"><path d="M12 2l3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z"/></svg></span>
+                        <span>3:46 PM</span>
+                    </div>
+                    <div class="panel" aria-hidden="true">
+                        <div class="now">
+                            <div class="cover"></div>
+                            <div><div class="t">Lichter der Stadt</div><div class="m">Nordwärts · Nachtfahrt</div></div>
+                        </div>
+                        <div class="p-done"><b><svg viewBox="0 0 24 24"><path d="M12 2l3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z"/></svg>In Your Favorites</b><span class="p-link">Remove</span></div>
+                        <div class="p-sep"></div>
+                        <div class="p-foot"><span class="p-link">Settings…</span><span>Quit<kbd>⌘Q</kbd></span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="wrap">
+                <h2>Small, quiet, made for this one job.</h2>
+                <ul class="facts">
+                    <li>
+                        <h3>Favorites right in Apple Music</h3>
+                        <p>StarTune marks the song as a favorite in your Apple Music account. You don’t have to look it up in Music first.</p>
+                    </li>
+                    <li>
+                        <h3>Starts with your Mac</h3>
+                        <p>Turn on “Launch at Login” in Settings, and StarTune is always in your menu bar.</p>
+                    </li>
+                    <li>
+                        <h3>No trackers, no server of my own</h3>
+                        <p>StarTune asks Music on your Mac what’s playing and otherwise only talks to Apple Music. No account with me, no analytics tools.</p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="section req">
+            <div class="wrap">
+                <h2>Requirements</h2>
+                <p>macOS 14 or later and Apple Music.</p>
+                <p>StarTune favorites songs from the Apple Music catalog. Radio stations can’t be favorited.</p>
             </div>
         </section>
     </main>
 
     <footer class="footer">
-        <div class="footer-content">
-            <span class="footer-copy">© 2026 Ben Kohler Digital Services</span>
-            <div class="footer-links">
+        <div class="wrap">
+            <span>© 2026 Ben Kohler Digital Services</span>
+            <nav aria-label="Legal">
                 <a href="https://benkohler.de" rel="noopener">Apps</a>
                 <a href="imprint.html">Imprint</a>
                 <a href="privacy.html">Privacy</a>
-            </div>
+            </nav>
         </div>
     </footer>
-
-    <script src="../js/main.js" defer></script>
 </body>
 </html>
