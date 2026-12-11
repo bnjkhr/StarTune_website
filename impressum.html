@@ -7,61 +7,19 @@
     <meta name="robots" content="noindex">
     <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
     <link rel="stylesheet" href="css/styles.css">
-    <style>
-        .legal {
-            max-width: 600px;
-            margin: 0 auto;
-            padding: 140px 24px 80px;
-        }
-        .legal h1 {
-            font-size: 32px;
-            font-weight: 700;
-            letter-spacing: -0.03em;
-            margin-bottom: 40px;
-        }
-        .legal h2 {
-            font-size: 14px;
-            font-weight: 600;
-            color: var(--gray-400);
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-            margin: 32px 0 12px;
-        }
-        .legal p {
-            color: var(--gray-600);
-            line-height: 1.7;
-            margin-bottom: 8px;
-        }
-        .legal-back {
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            margin-top: 48px;
-            font-size: 14px;
-            font-weight: 500;
-            color: var(--gray-500);
-            transition: color 0.2s;
-        }
-        .legal-back:hover {
-            color: var(--black);
-        }
-    </style>
 </head>
 <body>
     <header class="header">
-        <nav class="nav">
-            <a href="index.html" class="logo">StarTune</a>
-            <div class="nav-links">
-                <div class="lang-switcher">
-                    <a href="impressum.html" class="active">DE</a>
-                    <span>/</span>
-                    <a href="en/imprint.html">EN</a>
-                </div>
-            </div>
-        </nav>
+        <div class="wrap">
+            <a href="index.html" class="brand"><span class="app-icon" aria-hidden="true"></span>StarTune</a>
+            <nav class="lang" aria-label="Sprache">
+                <a href="impressum.html" aria-current="page" lang="de">DE</a>
+                <a href="en/imprint.html" lang="en">EN</a>
+            </nav>
+        </div>
     </header>
 
-    <main class="legal">
+    <main class="legal wrap">
         <h1>Impressum</h1>
 
         <p>Angaben gemäß § 5 DDG</p>
@@ -83,8 +41,8 @@
     </main>
 
     <footer class="footer">
-        <div class="footer-content">
-            <span class="footer-copy">© 2026 Ben Kohler Digital Services</span>
+        <div class="wrap">
+            <span>© 2026 Ben Kohler Digital Services</span>
         </div>
     </footer>
     <script src="js/mail.js" defer></script>
